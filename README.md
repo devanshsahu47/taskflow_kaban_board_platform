@@ -1,23 +1,5 @@
 # TaskFlow - Modern Kanban Board
 
-<p align="center">
-  <a href="https://github.com/your-username/TaskFlow-KanbanBoard" title="Go to GitHub repo">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://github.com/your-username/TaskFlow-KanbanBoard/stargazers" title="Go to GitHub stargazers">
-    <img src="https://img.shields.io/github/stars/your-username/TaskFlow-KanbanBoard?style=for-the-badge" alt="GitHub Repo stars" />
-  </a>
-  <a href="https://github.com/your-username/TaskFlow-KanbanBoard/forks" title="Go to forks">
-    <img src="https://img.shields.io/github/forks/your-username/TaskFlow-KanbanBoard?style=for-the-badge" alt="GitHub forks" />
-  </a>
-  <a href="https://github.com/your-username/TaskFlow-KanbanBoard/LICENSE" title="Go to license">
-    <img src="https://img.shields.io/github/license/your-username/TaskFlow-KanbanBoard?style=for-the-badge" alt="GitHub License" />
-  </a>
-  <a href="https://github.com/your-username/TaskFlow-KanbanBoard/graphs/contributors" title="Go to contributors">
-    <img src="https://img.shields.io/github/contributors/your-username/TaskFlow-KanbanBoard?style=for-the-badge" alt="GitHub contributors" />
-  </a>
-</p>
-
 A modern, full-stack Kanban board application for task management with drag-and-drop functionality, dark/light mode, and more!
 
 ## ✨ Features
@@ -35,7 +17,9 @@ A modern, full-stack Kanban board application for task management with drag-and-
 
 ## 📸 Screenshots
 
-<!-- You can add screenshots here later -->
+<img width="1920" height="861" alt="Screenshot (21)" src="https://github.com/user-attachments/assets/722d654a-7a77-4729-960e-5fc6942fef9f" />
+
+<img width="1920" height="870" alt="Screenshot (22)" src="https://github.com/user-attachments/assets/44503df5-47fa-4b84-a960-957a288cd48b" />
 
 ## 🛠️ Tech Stack
 
